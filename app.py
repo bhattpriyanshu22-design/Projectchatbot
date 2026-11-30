@@ -2,7 +2,7 @@ import streamlit as st
 from google import genai
 
 # 1. Connect to the AI
-client = genai.Client(api_key=st.secrets["GEMINI_API_KEY]")
+client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 # 2. Page Title
 st.title("My College AI Chatbot")
