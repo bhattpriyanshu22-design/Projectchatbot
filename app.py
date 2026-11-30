@@ -1,5 +1,8 @@
 import streamlit as st
 from google import genai
+cilent=genai.Client(
+    api_key=st.secrets["GEMINI_API_KEY"]
+)
 
 # 1. Connect to the AI
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
